@@ -1,48 +1,28 @@
 [
   {
     "site": "couleur",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "part": "1部"
   },
   {
     "site": "couleur",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "part": "2部"
   },
   {
-    "site": "couleur",
-    "date": "2026-12-04",
+    "site": "claris",
+    "date": "2026-12-06",
     "part": "1部"
   },
   {
-    "site": "couleur",
-    "date": "2026-12-04",
+    "site": "claris",
+    "date": "2026-12-06",
     "part": "2部"
   },
   {
     "site": "fuel",
-    "date": "2026-12-04",
-    "part": "2部"
-  },
-  {
-    "site": "claris",
     "date": "2026-12-06",
     "part": "1部"
-  },
-  {
-    "site": "claris",
-    "date": "2026-12-06",
-    "part": "2部"
-  },
-  {
-    "site": "couleur",
-    "date": "2026-12-06",
-    "part": "1部"
-  },
-  {
-    "site": "couleur",
-    "date": "2026-12-06",
-    "part": "2部"
   },
   {
     "site": "fuel",
@@ -132,11 +112,16 @@
   {
     "site": "fuel",
     "date": "2026-12-10",
+    "part": "2部"
+  },
+  {
+    "site": "fuel",
+    "date": "2026-12-11",
     "part": "1部"
   },
   {
     "site": "fuel",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "part": "2部"
   },
   {
@@ -185,17 +170,17 @@
     "part": "2部"
   },
   {
+    "site": "fuel",
+    "date": "2026-12-14",
+    "part": "1部"
+  },
+  {
     "site": "claris",
     "date": "2026-12-15",
     "part": "1部"
   },
   {
     "site": "claris",
-    "date": "2026-12-15",
-    "part": "2部"
-  },
-  {
-    "site": "fuel",
     "date": "2026-12-15",
     "part": "2部"
   },
@@ -270,6 +255,16 @@
     "part": "2部"
   },
   {
+    "site": "fuel",
+    "date": "2026-12-19",
+    "part": "1部"
+  },
+  {
+    "site": "fuel",
+    "date": "2026-12-19",
+    "part": "2部"
+  },
+  {
     "site": "claris",
     "date": "2026-12-20",
     "part": "1部"
@@ -342,6 +337,26 @@
   {
     "site": "couleur",
     "date": "2026-12-22",
+    "part": "2部"
+  },
+  {
+    "site": "claris",
+    "date": "2026-12-23",
+    "part": "1部"
+  },
+  {
+    "site": "claris",
+    "date": "2026-12-23",
+    "part": "2部"
+  },
+  {
+    "site": "couleur",
+    "date": "2026-12-23",
+    "part": "1部"
+  },
+  {
+    "site": "couleur",
+    "date": "2026-12-23",
     "part": "2部"
   }
 ]
