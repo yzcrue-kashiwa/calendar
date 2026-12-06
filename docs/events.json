@@ -368,5 +368,15 @@
     "site": "fuel",
     "date": "2026-12-24",
     "part": "2部"
+  },
+  {
+    "site": "couleur",
+    "date": "2026-12-25",
+    "part": "1部"
+  },
+  {
+    "site": "couleur",
+    "date": "2026-12-25",
+    "part": "2部"
   }
 ]
