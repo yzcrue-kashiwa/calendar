@@ -1,30 +1,5 @@
 [
   {
-    "site": "claris",
-    "date": "2026-12-09",
-    "part": "1部"
-  },
-  {
-    "site": "claris",
-    "date": "2026-12-09",
-    "part": "2部"
-  },
-  {
-    "site": "couleur",
-    "date": "2026-12-09",
-    "part": "1部"
-  },
-  {
-    "site": "couleur",
-    "date": "2026-12-09",
-    "part": "2部"
-  },
-  {
-    "site": "couleur",
-    "date": "2026-12-10",
-    "part": "1部"
-  },
-  {
     "site": "couleur",
     "date": "2026-12-10",
     "part": "2部"
@@ -45,6 +20,11 @@
     "part": "2部"
   },
   {
+    "site": "fuel",
+    "date": "2026-12-12",
+    "part": "1部"
+  },
+  {
     "site": "claris",
     "date": "2026-12-13",
     "part": "1部"
@@ -172,30 +152,35 @@
   {
     "site": "fuel",
     "date": "2026-12-19",
+    "part": "2部"
+  },
+  {
+    "site": "claris",
+    "date": "2026-12-20",
+    "part": "1部"
+  },
+  {
+    "site": "claris",
+    "date": "2026-12-20",
+    "part": "2部"
+  },
+  {
+    "site": "couleur",
+    "date": "2026-12-20",
+    "part": "1部"
+  },
+  {
+    "site": "couleur",
+    "date": "2026-12-20",
+    "part": "2部"
+  },
+  {
+    "site": "fuel",
+    "date": "2026-12-20",
     "part": "1部"
   },
   {
     "site": "fuel",
-    "date": "2026-12-19",
-    "part": "2部"
-  },
-  {
-    "site": "claris",
-    "date": "2026-12-20",
-    "part": "1部"
-  },
-  {
-    "site": "claris",
-    "date": "2026-12-20",
-    "part": "2部"
-  },
-  {
-    "site": "couleur",
-    "date": "2026-12-20",
-    "part": "1部"
-  },
-  {
-    "site": "couleur",
     "date": "2026-12-20",
     "part": "2部"
   },
@@ -203,11 +188,6 @@
     "site": "claris",
     "date": "2026-12-21",
     "part": "1部"
-  },
-  {
-    "site": "claris",
-    "date": "2026-12-21",
-    "part": "2部"
   },
   {
     "site": "couleur",
@@ -262,6 +242,11 @@
   {
     "site": "fuel",
     "date": "2026-12-23",
+    "part": "1部"
+  },
+  {
+    "site": "fuel",
+    "date": "2026-12-23",
     "part": "2部"
   },
   {
@@ -281,16 +266,6 @@
   },
   {
     "site": "couleur",
-    "date": "2026-12-24",
-    "part": "2部"
-  },
-  {
-    "site": "fuel",
-    "date": "2026-12-24",
-    "part": "1部"
-  },
-  {
-    "site": "fuel",
     "date": "2026-12-24",
     "part": "2部"
   },
@@ -347,31 +322,46 @@
   {
     "site": "fuel",
     "date": "2026-12-27",
+    "part": "2部"
+  },
+  {
+    "site": "claris",
+    "date": "2026-12-28",
+    "part": "1部"
+  },
+  {
+    "site": "claris",
+    "date": "2026-12-28",
+    "part": "2部"
+  },
+  {
+    "site": "couleur",
+    "date": "2026-12-28",
+    "part": "1部"
+  },
+  {
+    "site": "couleur",
+    "date": "2026-12-28",
+    "part": "2部"
+  },
+  {
+    "site": "fuel",
+    "date": "2026-12-28",
+    "part": "1部"
+  },
+  {
+    "site": "couleur",
+    "date": "2026-12-29",
+    "part": "2部"
+  },
+  {
+    "site": "fuel",
+    "date": "2026-12-29",
     "part": "1部"
   },
   {
     "site": "fuel",
-    "date": "2026-12-27",
-    "part": "2部"
-  },
-  {
-    "site": "claris",
-    "date": "2026-12-28",
-    "part": "1部"
-  },
-  {
-    "site": "claris",
-    "date": "2026-12-28",
-    "part": "2部"
-  },
-  {
-    "site": "couleur",
-    "date": "2026-12-28",
-    "part": "1部"
-  },
-  {
-    "site": "couleur",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "part": "2部"
   }
 ]
