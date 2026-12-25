@@ -5,6 +5,11 @@
     "part": "1部"
   },
   {
+    "site": "fuel",
+    "date": "2026-12-25",
+    "part": "1部"
+  },
+  {
     "site": "claris",
     "date": "2026-12-26",
     "part": "1部"
@@ -13,11 +18,6 @@
     "site": "claris",
     "date": "2026-12-26",
     "part": "2部"
-  },
-  {
-    "site": "fuel",
-    "date": "2026-12-26",
-    "part": "1部"
   },
   {
     "site": "fuel",
@@ -31,11 +31,6 @@
   },
   {
     "site": "claris",
-    "date": "2026-12-27",
-    "part": "2部"
-  },
-  {
-    "site": "fuel",
     "date": "2026-12-27",
     "part": "2部"
   },
@@ -53,6 +48,11 @@
     "site": "couleur",
     "date": "2026-12-28",
     "part": "2部"
+  },
+  {
+    "site": "fuel",
+    "date": "2026-12-28",
+    "part": "1部"
   },
   {
     "site": "fuel",
@@ -85,16 +85,6 @@
     "part": "2部"
   },
   {
-    "site": "fuel",
-    "date": "2027-01-02",
-    "part": "1部"
-  },
-  {
-    "site": "fuel",
-    "date": "2027-01-02",
-    "part": "2部"
-  },
-  {
     "site": "claris",
     "date": "2027-01-03",
     "part": "1部"
@@ -113,6 +103,11 @@
     "site": "couleur",
     "date": "2027-01-03",
     "part": "2部"
+  },
+  {
+    "site": "fuel",
+    "date": "2027-01-03",
+    "part": "1部"
   },
   {
     "site": "fuel",
@@ -162,11 +157,6 @@
   {
     "site": "fuel",
     "date": "2027-01-05",
-    "part": "1部"
-  },
-  {
-    "site": "fuel",
-    "date": "2027-01-05",
     "part": "2部"
   },
   {
@@ -227,6 +217,16 @@
   {
     "site": "fuel",
     "date": "2027-01-07",
+    "part": "2部"
+  },
+  {
+    "site": "fuel",
+    "date": "2027-01-08",
+    "part": "1部"
+  },
+  {
+    "site": "fuel",
+    "date": "2027-01-08",
     "part": "2部"
   },
   {
@@ -271,16 +271,6 @@
   },
   {
     "site": "couleur",
-    "date": "2027-01-10",
-    "part": "2部"
-  },
-  {
-    "site": "fuel",
-    "date": "2027-01-10",
-    "part": "1部"
-  },
-  {
-    "site": "fuel",
     "date": "2027-01-10",
     "part": "2部"
   },
@@ -303,6 +293,11 @@
     "site": "couleur",
     "date": "2027-01-11",
     "part": "2部"
+  },
+  {
+    "site": "fuel",
+    "date": "2027-01-11",
+    "part": "1部"
   },
   {
     "site": "fuel",
@@ -343,11 +338,6 @@
     "site": "claris",
     "date": "2027-01-13",
     "part": "2部"
-  },
-  {
-    "site": "fuel",
-    "date": "2027-01-13",
-    "part": "1部"
   },
   {
     "site": "fuel",
